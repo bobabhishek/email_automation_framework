@@ -1,0 +1,13 @@
+========== GENERATED EMAIL ==========
+
+Subject: {{ subject }}
+
+{{ greeting }}
+
+{% for paragraph in body_paragraphs %}
+{{ paragraph }}
+
+{% endfor %}
+{{ signature }}
+
+====================================
